@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "PC/MAC 워킹트래커 개인정보 처리방침"
+title: "타임 렌즈 개인정보 처리방침"
 permalink: /windows/time-lens/
 ---
 
-# PC/MAC 워킹트래커 개인정보 처리방침 (Privacy Policy)
+# 타임 렌즈 개인정보 처리방침 (Privacy Policy)
 
 **최종 수정일 / Last Updated**: 2026년 12월 23일 (December 23, 2026)  
 **적용 대상 / Applies To**: PC/MAC 워킹트래커 (`working_tracker`) Windows / macOS 데스크톱 앱
@@ -100,7 +100,6 @@ PC/MAC 워킹트래커(이하 "본 앱")는 사용자의 개인정보와 프라�
 
 본 개인정보 처리방침 또는 앱 사용과 관련하여 질문이나 의견이 있으신 경우 아래로 문의해 주시기 바랍니다.
 
-- **프로젝트 저장소 (GitHub)**: [windowsPC-usage Issues](https://github.com/dallab-studio/windowsPC-usage/issues)
 - **문의 이메일**: `smartup.kr@gmail.com`
 
 ---
@@ -155,5 +154,4 @@ When you approve **Data Sharing Consent** to view **Stats > All Users**, the App
 ### 5. Contact Information
 
 For inquiries, bug reports, or privacy concerns regarding Working Tracker, please contact:
-- **GitHub Issues**: [windowsPC-usage Repository](https://github.com/dallab-studio/windowsPC-usage/issues)
 - **Email**: `smartup.kr@gmail.com`
